@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nova Nurhamdani</h1>
-<p align="justify">Frontend Engineer with 4+ years of experience in JavaScript and TypeScript, specializing in React.js, Next.js, and React Native. Proven track record of building scalable, user-friendly web and mobile applications. Skilled in state management (xState, Redux, React Context), dynamic form generation (React JSON Schema Form), and WordPress development, including custom plugin creation for seamless content management. Passionate about clean code, best practices, and delivering seamless digital experiences.</p>
+<p align="justify">Frontend Engineer with 5+ years of experience in JavaScript and TypeScript, specializing in React.js, Next.js, and React Native. Proven track record of building scalable, user-friendly web and mobile applications. Skilled in state management (xState, Redux, React Context), dynamic form generation (React JSON Schema Form), and WordPress development, including custom plugin creation for seamless content management. Passionate about clean code, best practices, and delivering seamless digital experiences.</p>
 
 - 👨‍💻 All of my projects are available at [https://novanop.com](https://novanop.com)
 
